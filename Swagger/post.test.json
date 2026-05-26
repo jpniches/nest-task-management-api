@@ -1,0 +1,29 @@
+{
+  "test": [
+    {
+      "id": "1",
+      "title": "A tarefa mais legal do mundo",
+      "description": "Tarefa top",
+      "status": "Feito",
+      "expirationDate": "2026-05-26"
+    },
+    {
+      "id": "2",
+      "title": "A pior tarefa do mundo",
+      "description": "Tarefa ruim",
+      "status": "Atrasado",
+      "expirationDate": "2026-05-26"
+    },
+    {
+      "id": "3",
+      "title": "Tarefa mais ou menos do mundo",
+      "description": "Tarefa mais ou menos",
+      "status": "Mais ou menos feita",
+      "expirationDate": "2026-05-26"
+    },
+    {
+      "username": "jp",
+      "password": "12345678"
+    }
+  ]
+}
